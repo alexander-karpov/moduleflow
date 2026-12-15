@@ -1,0 +1,53 @@
+{
+  "name": "moduleflow",
+  "version": "0.1.0",
+  "description": "Explore TypeScript workspace dependencies down to individual exports in an interactive local graph.",
+  "type": "module",
+  "bin": {
+    "moduleflow": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "license": "MIT",
+  "keywords": [
+    "typescript",
+    "monorepo",
+    "workspaces",
+    "dependency-graph",
+    "visualization"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --import tsx --test test/*.test.ts",
+    "prepack": "npm run build",
+    "test:browser": "node test/browser.mjs"
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "get-tsconfig": "^4.14.7",
+    "open": "^10.2.0",
+    "postcss": "^8.5.35",
+    "postcss-value-parser": "^4.2.0",
+    "tinyglobby": "^0.2.17",
+    "typescript": "^5.9.3",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@dagrejs/dagre": "^3.1.5",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@xyflow/react": "^13.1.0",
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.92.0",
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16"
+  }
+}
